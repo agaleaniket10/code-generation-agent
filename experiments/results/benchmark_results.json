@@ -1,0 +1,138 @@
+{
+  "model": "llama3.1",
+  "timestamp": "2026-05-06T17:36:27",
+  "results": [
+    {
+      "strategy": "direct",
+      "strategy_name": "Direct",
+      "problem": "csv_summary",
+      "success": true,
+      "first_attempt_pass": true,
+      "attempts_needed": 1,
+      "elapsed_seconds": 13.4,
+      "tests_passed": 4,
+      "tests_total": 4
+    },
+    {
+      "strategy": "direct",
+      "strategy_name": "Direct",
+      "problem": "log_parser",
+      "success": true,
+      "first_attempt_pass": true,
+      "attempts_needed": 1,
+      "elapsed_seconds": 14.8,
+      "tests_passed": 4,
+      "tests_total": 4
+    },
+    {
+      "strategy": "direct",
+      "strategy_name": "Direct",
+      "problem": "json_transform",
+      "success": true,
+      "first_attempt_pass": true,
+      "attempts_needed": 1,
+      "elapsed_seconds": 16.3,
+      "tests_passed": 6,
+      "tests_total": 6
+    },
+    {
+      "strategy": "direct",
+      "strategy_name": "Direct",
+      "problem": "word_frequency",
+      "success": true,
+      "first_attempt_pass": true,
+      "attempts_needed": 1,
+      "elapsed_seconds": 7.8,
+      "tests_passed": 5,
+      "tests_total": 5
+    },
+    {
+      "strategy": "cot",
+      "strategy_name": "Chain-of-Thought",
+      "problem": "csv_summary",
+      "success": true,
+      "first_attempt_pass": true,
+      "attempts_needed": 1,
+      "elapsed_seconds": 12.1,
+      "tests_passed": 4,
+      "tests_total": 4
+    },
+    {
+      "strategy": "cot",
+      "strategy_name": "Chain-of-Thought",
+      "problem": "log_parser",
+      "success": true,
+      "first_attempt_pass": true,
+      "attempts_needed": 1,
+      "elapsed_seconds": 12.6,
+      "tests_passed": 4,
+      "tests_total": 4
+    },
+    {
+      "strategy": "cot",
+      "strategy_name": "Chain-of-Thought",
+      "problem": "json_transform",
+      "success": true,
+      "first_attempt_pass": true,
+      "attempts_needed": 1,
+      "elapsed_seconds": 12.6,
+      "tests_passed": 6,
+      "tests_total": 6
+    },
+    {
+      "strategy": "cot",
+      "strategy_name": "Chain-of-Thought",
+      "problem": "word_frequency",
+      "success": true,
+      "first_attempt_pass": true,
+      "attempts_needed": 1,
+      "elapsed_seconds": 11.2,
+      "tests_passed": 5,
+      "tests_total": 5
+    },
+    {
+      "strategy": "few_shot",
+      "strategy_name": "Few-Shot",
+      "problem": "csv_summary",
+      "success": true,
+      "first_attempt_pass": true,
+      "attempts_needed": 1,
+      "elapsed_seconds": 7.1,
+      "tests_passed": 4,
+      "tests_total": 4
+    },
+    {
+      "strategy": "few_shot",
+      "strategy_name": "Few-Shot",
+      "problem": "log_parser",
+      "success": true,
+      "first_attempt_pass": true,
+      "attempts_needed": 1,
+      "elapsed_seconds": 8.5,
+      "tests_passed": 4,
+      "tests_total": 4
+    },
+    {
+      "strategy": "few_shot",
+      "strategy_name": "Few-Shot",
+      "problem": "json_transform",
+      "success": true,
+      "first_attempt_pass": true,
+      "attempts_needed": 1,
+      "elapsed_seconds": 6.4,
+      "tests_passed": 6,
+      "tests_total": 6
+    },
+    {
+      "strategy": "few_shot",
+      "strategy_name": "Few-Shot",
+      "problem": "word_frequency",
+      "success": true,
+      "first_attempt_pass": true,
+      "attempts_needed": 1,
+      "elapsed_seconds": 7.8,
+      "tests_passed": 5,
+      "tests_total": 5
+    }
+  ]
+}
